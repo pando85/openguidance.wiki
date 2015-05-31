@@ -7,6 +7,8 @@ It must be simple and probably based in Kivy to allow cross-platform.
 ## GPS
 First approach it's only take simulated data, them we can try with sockets and rtklib or just use serial port gps input.
 
+GPS coordinates must be changed from latitude altitude to UTM (cartesian projected coordinates), to do this we can use [utm library](https://pypi.python.org/pypi/utm). 
+
 ## Guidance 
 It's going to be in a PID controller to follow the desired route, controlling a motor that mecanically control the steering.
 A kalman filter to improve track of gps signal.
